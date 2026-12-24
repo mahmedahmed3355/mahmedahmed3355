@@ -39,11 +39,8 @@ now:       building CrossStack-Bench tasks → first GRPO run on a held-out comp
 
 ```mermaid
 flowchart LR
-    CS["<b>CrossStack-Bench</b><br/>multi-domain tasks<br/>milestones · compositional split"] -->|train + dev| F
-    F["<b>forge-rl</b><br/>validate → audit → run → train<br/>TRL SFT · DPO · GRPO"] -->|held-out eval| AC
-    AC["<b>ai-code-evaluation-benchmarks</b><br/>38 hard single-domain tasks<br/>never trained on"]
-    F -->|audit every task| CS
-    F -->|audit every task| AC
+    CS["<b>CrossStack-Bench</b><br/>training tasks"] -->|train| F["<b>forge-rl</b><br/>audit · run · train"]
+    F -->|held-out eval| AC["<b>ai-code-eval</b><br/>38 test tasks"]
 ```
 
 <table>
@@ -60,7 +57,7 @@ a Docker container per episode, train with TRL, report what changed.
 - compositional train/test split checks
 - CI: lint, tests, Docker, training smoke
 
-<img src="https://img.shields.io/github/stars/mahmedahmed3355/forge-rl?style=flat-square&color=00BFFF" alt="stars" /> <img src="https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square" alt="license" />
+<img src="https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square" alt="license" />
 
 </td>
 <td width="33%" valign="top">
@@ -74,7 +71,7 @@ milestone, and a test split of **domain combinations never seen together in trai
 - canary strings against contamination
 - early: tasks being added
 
-<img src="https://img.shields.io/github/stars/mahmedahmed3355/CrossStack-Bench?style=flat-square&color=00BFFF" alt="stars" /> <img src="https://img.shields.io/badge/status-early-orange?style=flat-square" alt="status" />
+<img src="https://img.shields.io/badge/status-early-orange?style=flat-square" alt="status" />
 
 </td>
 <td width="33%" valign="top">
@@ -87,7 +84,7 @@ algorithms, Arabic NLP.
 - **35 / 36 CPU tasks robust** against all shortcut probes ([report](https://github.com/mahmedahmed3355/ai-code-evaluation-benchmarks/blob/main/results/forge-audit.md))
 - held out: never used for training
 
-<img src="https://img.shields.io/github/stars/mahmedahmed3355/ai-code-evaluation-benchmarks?style=flat-square&color=00BFFF" alt="stars" /> <img src="https://img.shields.io/badge/tasks-38-blueviolet?style=flat-square" alt="tasks" />
+<img src="https://img.shields.io/badge/tasks-38-blueviolet?style=flat-square" alt="tasks" />
 
 </td>
 </tr>
@@ -97,12 +94,12 @@ algorithms, Arabic NLP.
 
 ### 🏆 Achievements
 
-| | |
-|:---:|:---|
-| 🥇 | **LILTBench Hackathon** (Lilt × AI Collective): authored 3 Arabic evaluation tasks (Easy → Very Hard) for a 92-task multilingual LLM benchmark; one task scored a **perfect 15 / 15**. Team rank #6 of 7. [Leaderboard](https://github.com/lilt/liltbench-tasks-public/blob/main/LEADERBOARD.md) |
-| 🛡️ | **Shortcut audit of a 38-task agent benchmark**: 6 non-solutions run against every CPU task on GitHub Actions; 35 / 36 robust, one partial-credit leak found (14% for an empty `{}`), and one bug found and fixed in the audit tool itself. |
-| 📄 | **3 publications** on Zenodo (computer vision: plant disease classification, cutting-technique assessment, ball tracking). |
-| ✅ | **Micro1 certified**: passed Micro1's AI technical evaluation and joined its vetted talent pool. |
+<table>
+<tr><td align="center">🥇</td><td><b>LILTBench Hackathon</b> (Lilt × AI Collective): authored 3 Arabic evaluation tasks (Easy → Very Hard) for a 92-task multilingual LLM benchmark; one task scored a <b>perfect 15 / 15</b>. Team rank #6 of 7. <a href="https://github.com/lilt/liltbench-tasks-public/blob/main/LEADERBOARD.md">Leaderboard</a></td></tr>
+<tr><td align="center">🛡️</td><td><b>Shortcut audit of a 38-task agent benchmark</b>: 6 non-solutions run against every CPU task on GitHub Actions; 35 / 36 robust, one partial-credit leak found (14% for an empty <code>{}</code>), and one bug found and fixed in the audit tool itself.</td></tr>
+<tr><td align="center">📄</td><td><b>3 publications</b> on Zenodo (computer vision: plant disease classification, cutting-technique assessment, ball tracking).</td></tr>
+<tr><td align="center">✅</td><td><b>Micro1 certified</b>: passed Micro1's AI technical evaluation and joined its vetted talent pool.</td></tr>
+</table>
 
 <details>
 <summary><b>📜 Micro1 certificate</b></summary>
@@ -190,10 +187,6 @@ algorithms, Arabic NLP.
 ---
 
 ### 📈 Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahmedahmed3355&bg_color=0D1117&color=00BFFF&line=00BFFF&point=FFFFFF&area=true&area_color=00BFFF&hide_border=true" width="100%" alt="Contribution graph" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mahmedahmed3355&theme=tokyonight&hide_border=true&background=0D1117&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF" alt="GitHub streak" />
