@@ -1,266 +1,222 @@
-<!-- =============================== -->
-<!-- 🌟 HEADER SECTION -->
-<!-- =============================== -->
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&color=00BFFF&center=true&vCenter=true&width=800&lines=👋+Hi,+I'm+Mohamed+El+Shrbeny;AI/ML+Engineer+|+Computer+Vision+%26+LLMs;Building+Intelligent+AI+Systems+🚀" alt="Typing SVG" />
-</div>
-
----
-
-<div align="center">
-
-# 🚀 MLOps & LLM Platform Engineering Stack
-
-### ⚡ High-Performance Inference & Serving
-![vLLM](https://img.shields.io/badge/vLLM-FF9D00?style=for-the-badge&logo=rocket&logoColor=white)
-![SGLang](https://img.shields.io/badge/SGLang-007FFF?style=for-the-badge&logo=rocket&logoColor=white)
-![Triton](https://img.shields.io/badge/Triton_Inference-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Ray](https://img.shields.io/badge/Ray-028CF0?style=for-the-badge&logo=ray&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-
-### 🧠 Large Language Models & Core AI
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-black?style=for-the-badge&logo=chainlink&logoColor=white)
-
-### 🏗️ MLOps & Infrastructure Orchestration
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Kubeflow](https://img.shields.io/badge/Kubeflow-007DFF?style=for-the-badge&logo=kubeflow&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Flyte](https://img.shields.io/badge/Flyte-magenta?style=for-the-badge&logo=flyte&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/Argo_CD-FF7F00?style=for-the-badge&logo=argo-cd&logoColor=white)
-![FluxCD](https://img.shields.io/badge/Flux_CD-00ADD8?style=for-the-badge&logo=flux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### 👁️ Computer Vision & Image Intelligence
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Image_Processing](https://img.shields.io/badge/Image_Processing-005963?style=for-the-badge&logo=imagej&logoColor=white)
-![Object_Detection](https://img.shields.io/badge/Object_Detection-FFD700?style=for-the-badge&logo=google-lens&logoColor=black)
-![Segmentation](https://img.shields.io/badge/Segmentation-4CAF50?style=for-the-badge&logo=target&logoColor=white)
-![OCR](https://img.shields.io/badge/OCR-FF5722?style=for-the-badge&logo=google-keep&logoColor=white)
-
-### ⛓️ Data Engineering & Pipelines
-![Apache_Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
-![Apache_Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 📊 Observability & Monitoring
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-## 🏆 Highlights & Achievements
-
-[![LILTBench](https://img.shields.io/badge/LILTBench%20Hackathon-Task%20Author-blue?style=for-the-badge&logo=github)](https://github.com/lilt/liltbench-tasks-public/blob/main/LEADERBOARD.md)
-</div>
-
----
-
-## 🚀 About Me  
-
-<div align="center">
-  <h1 align="center">Mohamed | AI & MLOps Infrastructure Engineer</h1>
-  <p align="center">
-    <b>Building the future of Domain-Specific LLMs & Agentic Evaluation Environments</b> <br />
-    <i>Specialized in High-Performance Inference, RL Environments, and Distributed Pipelines</i>
-  </p>
-</div>
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <br />
-      <b>Full-Stack AI & MLOps Engineer</b> dedicated to building scalable, high-performance AI systems. <br />
-      Bridging the gap between <i>Complex Deep Learning</i> and <i>Production-grade Infrastructure</i>.
-      <br /> <br />
-    </td>
-  </tr>
-</table>
-
-### 🛠️ Strategic Expertise (Aligned with Production Standards)
-
-* **🧠 Large Language Models & Agentic Evaluation**
-  * **Agentic Systems & RL Environments:** Designing Gymnasium & OpenEnv benchmarks for long-horizon evaluation.
-  * **Alignment & Benchmarking:** Expert in Instruction Fine-Tuning, Alignment (DPO, PPO, RLHF), and Anti-Cheat Verifiers.
-  * **Pipelines:** Building complete pipelines from Pretraining to Performance Monitoring.
-
-* **⚡ Model Optimization & Efficiency**
-  * **Efficient Finetuning:** Specialized in LoRA, QLoRA, and Adapter Fusion.
-  * **Distributed Training:** Scaling via DDP, Tensor Parallel, and FSDP.
-  * **Quantization:** Reducing latency using AWQ, GPTQ, and ONNX.
-
-* **🏗️ MLOps & Production Serving**
-  * **Serving:** High-throughput deployment using **vLLM**, **NVIDIA Triton**, and **KServe**.
-  * **Infrastructure:** **Kubernetes**, **Docker**, **Knative**, and **Fabric Manager**.
-  * **APIs:** Developing robust backends with **FastAPI** and **Flask**.
-
-* **👁️ Computer Vision Intelligence**
-  * Advanced **Segmentation**, **Object Detection**, and **OCR** for multimodal integration.
-
-## 🏆 Achievements & Competitions
-
-| Event | Rank | Description | Links |
-| :--- | :---: | :--- | :---: |
-| **LILTBench Hackathon** (Lilt × AI Collective) | **#6 / 7 teams** | Authored 3 Arabic evaluation tasks (Easy → Very Hard) for a 92-task multilingual LLM benchmark; one task scored a perfect 15/15. | [Leaderboard](https://github.com/lilt/liltbench-tasks-public/blob/main/LEADERBOARD.md) |
----
-
-### 💡 My Philosophy
-> **"I don't just train models; I design AI ecosystems that think, reason, and scale. Transforming GPU raw power into seamless, real-world value."**
-
-<div align="center">
-  <h3>🛠️ Most Used Languages & Tools</h3>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Shell_Script-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-</div>
-
-<br />
-
-<div align="center">
-  <a href="mailto:ML_mohamed_ahmed_87@outlook.com">
-    <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-green?style=for-the-badge&logo=github" alt="Status" />
-  </a>
-</div>
-
----
-
-## 🚀 Highlight Projects
-
-| 🌟 Project | 🧩 Description | 🔗 Link |
-|-------------|----------------|-----------|
-| **AgentForge-Bench** | Benchmark suite for evaluating autonomous AI agents on realistic, multi-step terminal and environment-based tasks (Gymnasium & OpenEnv wrapped). | [GitHub Link](https://github.com/mahmedahmed3355/AgentForge-Bench) |
-| **AI Code Evaluation Benchmarks** | Terminal-Bench 3–style evaluation tasks covering CUDA/GPU engineering, backend systems, distributed infrastructure, algorithms, and multilingual evaluation. | [GitHub Link](https://mahmedahmed3355.github.io/ai-code-evaluation-benchmarks) |
-| Recommendation System | LLM + RAG + CV pipeline | [Link](https://github.com/mahmedahmed3355/AI_Recommandiation_System) |
-| AI Image Restoration App | Denoising & Super-Resolution | [HuggingFace](https://huggingface.co/spaces/mohamed12ahmed/Restormer_Santi) |
-| OCR Scanner App | Multi-page scan to PDF with Tesseract | [HuggingFace](https://huggingface.co/spaces/mohamed12ahmed/OCRscanFix) |
-| Medical Imaging Diagnosis Agent | Streamlit + LLM + CV | [Link](https://github.com/mohamed12ahmed/medical_imaging_agent) |
-| AI News Agent Team | Multi-agent educational content generator | [Link](https://github.com/mahmedahmed3355/News_Research-AI) |
-| Medical Image Chatbot | RAG + ChromaDB | [Link](https://github.com/mahmedahmed3355/Medical_chatbot_RAG) |
-| Smart Hotel Reservation System | LightGBM OCR Agent | [Link](https://github.com/mahmedahmed3355/Smart-Hotel-Reservation-System-AI-Powered) |
-| Attention Library for Computer Vision | Several Attention Techniques in Computer Vision | [Link](https://github.com/mahmedahmed3355/attention-in-cv) |
-| CAMELYON17 Breast Cancer Detection | Diagnose breast cancer via deep learning | [Link](https://github.com/mahmedahmed3355/CAMELYON17-Breast-Cancer-Detection) |
-| CGIAR Root Volume Estimation Challenge | Predict root volume from plant images using multi-modal data | [Link](https://github.com/mahmedahmed3355/CGIAR-Root-Volume-Estimation-Challenge) |
-| ZINDI Mapping Floods in South Africa | ML models to detect and map flood-affected areas | [Link](https://github.com/mahmedahmed3355/ZINDI--Mapping-Floods-in-South-Africa) |
-| Text-to-MySQL Query Generator | Converts natural text (English/Arabic) into executable MySQL | [Link](https://github.com/mahmedahmed3355/Text-to-MySQL-Queries) |
-| AI Bubble Sheet | Intelligent Bubble sheet app using OpenCV, LSD edge detection, Flutter | [Link](https://github.com/mahmedahmed3355/Bubble-Sheet-with-Flutter) |
-| RLHF Notebooks | Implementation for Reinforcement Learning from Human Feedback (RLHF) | [Link](https://github.com/mahmedahmed3355/RLHF_notebooks) |
-| Multimodal Remote Sensing Analysis | Multimodal Learning for Satellite Imagery (GeoCLIP & Flamingo) | [Link](https://github.com/mahmedahmed3355/Multimodal-RemoteSensing-Understanding) |
-| AI Music Composer | End-to-end AI Music Composer (K8s, Jenkins, GCP) | [Link](https://github.com/mahmedahmed3355/-AI-Music-Composer-) |
-
----
-
-## ⚙️ Core Tech Skills
-
-### 💻 Languages & Performance
-`Python` • `Modern C++` • `SQL` • `Bash / Shell`
-
-### 🤖 AI, LLMs & Advanced Orchestration
-* **Models:** `PyTorch` • `TensorFlow` • `HuggingFace` • `Transformers`
-* **Agents:** `LangGraph` • `CrewAI` • `AutoGen` • `Agno` • `LangChain`
-* **Techniques:** `RAG` • `CAG` • `DSPy` • `Prompt Engineering` • `Agentic Workflows`
-
-### ⚡ Model Optimization & Post-Training
-* **Alignment:** `SFT` • `RLHF` • `DPO` • `PPO`
-* **Optimization:** `Quantization (AWQ/GPTQ)` • `LoRA/QLoRA` • `ONNX` • `Model Distillation`
-
-### 🏗️ MLOps & Scalable Infrastructure
-* **Serving:** `vLLM` • `NVIDIA Triton` • `KServe` • `Knative`
-* **Orchestration:** `Kubernetes` • `Docker` • `ArgoCD` • `FluxCD`
-* **Pipelines:** `MLflow` • `Flyte` • `Airflow` • `DVC` • `Jenkins`
-* **Cloud:** `GCP (Google Cloud)` • `AWS` • `Fabric Manager`
-
-### 🗃️ Data & Cloud-Native Storage
-* **Vector DBs:** `Pinecone` • `Milvus` • `ChromaDB`
-* **Databases:** `PostgreSQL` • `MongoDB` • `MySQL` • `Redis`
-* **Big Data:** `Apache Spark` • `Kafka`
-
-### 👁️ Computer Vision & Multimedia
-`OpenCV` • `Image Processing` • `Object Detection` • `Segmentation` • `OCR`
-
-### 🧰 Tools & Platforms
-`Git` • `Linux` • `Flutter` • `FastAPI` • `Flask` • `Streamlit`
-
-### 📊 AI Evaluation, Benchmarking & RL Environments
-* **Frameworks & Framework Design:** `Harbor` • `Terminal-Bench` • `Gymnasium Wrappers` • `OpenEnv` • `LangSmith` • `DeepEval`
-* **Evaluation Protocols:** `Multi-step Terminal Benchmarking` • `LLM-as-a-Judge` • `Pairwise Evaluation` • `Human Feedback`
-* **Infrastructure & Verification:** `Isolated Docker Provisioning` • `Deterministic Verifiers & Oracle Validation` • `Trajectory Logging & Anti-Cheat Auditing`
-* **Benchmarks Built:** `AgentForge-Bench` • `AI Code Evaluation Benchmarks (Terminal-Bench 3 style)`
-
-### 🚀 GPU Computing & Optimization
-* **GPU:** `CUDA` • `cuDNN` • `NCCL`
-* **Inference:** `TensorRT` • `TensorRT-LLM`
-* **Profiling:** `Nsight Systems` • `Nsight Compute`
-* **Optimization:** `Kernel Optimization` • `Mixed Precision` • `Quantization`
-
-### 🌐 Distributed AI Systems
-* **Training:** `DDP` • `FSDP`
-* **Inference:** `Tensor Parallelism` • `Pipeline Parallelism`
-* **Communication:** `NCCL` • `NVLink`
-
-### 🔍 Retrieval & Search Systems
-* **Retrieval:** `Hybrid Search`
-* **Ranking:** `Reranking`
-* **Embeddings:** `Semantic Search`
-
----
-
-## Certifications
-
-### Micro1 AI Certification
-
-Certified by Micro1 after successfully passing their AI technical evaluation process.
-
-- Outstanding performance in Micro1 AI Interview
-- Added to Micro1's vetted talent pool
-- Evaluated on AI engineering, problem-solving, and technical communication
+<!-- ═════════════════════════════ HEADER ═════════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00BFFF&height=210&section=header&text=Mohamed%20El%20Shrbeny&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=RL%20Environments%20%E2%80%A2%20Agent%20Evaluation%20%E2%80%A2%20LLM%20Post-Training&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Mohamed El Shrbeny" />
+</p>
 
 <p align="center">
-  <img src="micro1_certificate.png" alt="Micro1 Certification" width="800"/>
+  <a href="https://github.com/mahmedahmed3355">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00BFFF&center=true&vCenter=true&width=760&lines=I+build+tasks+that+terminal+agents+cannot+cheat.;Then+I+train+agents+on+them.;Harbor+%E2%80%A2+Terminal-Bench+%E2%80%A2+TRL+%E2%80%A2+GRPO+%E2%80%A2+Docker;Can+an+agent+compose+skills+it+learned+apart%3F" alt="Typing intro" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-ahmed-687209383/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ML_mohamed_ahmed_87@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
+  <a href="https://orcid.org/0009-0001-3342-7233"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://huggingface.co/mohamed12ahmed"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mahmedahmed3355&style=flat-square&color=00BFFF&label=profile+views" alt="Profile views" />
+  <img src="https://img.shields.io/badge/status-open_to_opportunities-2ea44f?style=flat-square" alt="Open to opportunities" />
 </p>
 
 ---
 
-## 📚 Publications
+### 👋 About
 
-| 🧠 Title | 🔗 DOI / Link |
-|----------|---------------|
-| **Paddy Leaf Disease Classification using Enhanced CoAtNet + MobileNetV2** | [🔗 Zenodo](https://zenodo.org/doi/10.5281/zenodo.17068685) |
-| **AI-Powered Assessment of Vegetable Cutting Techniques** | [🔗 DOI](https://doi.org/10.5281/zenodo.17566233) |
-| **YOLO + Kalman Filter for Tennis Ball Tracking** | [🔗 DOI](https://doi.org/10.5281/zenodo.17142022) |
+I work on the part of agent training that decides whether the training means anything: **the tasks and
+the rewards.** I build long-horizon terminal tasks for AI coding agents, attack their verifiers until
+shortcuts score zero, and use them to train and evaluate agents with RL.
 
----
-
-## 🧩 GitHub & LeetCode Stats
-
-<div align="center">
-  
-![LeetCode Stats](https://leetcard.jacoblin.cool/mohamed2236945?theme=dark&font=Karma&ext=contest)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=mahmedahmed3355&layout=compact)
-
-</div>
+```yaml
+focus:     [RL environments for terminal agents, agent evaluation, LLM post-training]
+question:  "Can an agent that learned CUDA + PyTorch and FastAPI + Redis apart solve them together?"
+stack:     [Python, PyTorch, TRL, vLLM, Docker, Kubernetes, CUDA, FastAPI]
+now:       building CrossStack-Bench tasks → first GRPO run on a held-out compositional split
+```
 
 ---
 
-## 📬 Contact Me
+### 🔬 Current work: one system, three repos
 
-📧 **Email:** [ML_mohamed_ahmed_87@outlook.com](mailto:ML_mohamed_ahmed_87@outlook.com)  
-🌍 **LinkedIn:** [mohamed-ahmed-687209383](https://www.linkedin.com/in/mohamed-ahmed-687209383/)
-🧠 **Blog:** [DeepLearning4ComputerVision](https://deeplearning4computervision.blogspot.com/)  
-🧾 **ORCID:** [0009-0001-3342-7233](https://orcid.org/0009-0001-3342-7233)  
-💼 **Turing:** [Profile](https://matching.turing.com/developer-resume-preview/5a6633e073a587a1308830e22e25c3476db9225542b473)
+```mermaid
+flowchart LR
+    CS["<b>CrossStack-Bench</b><br/>multi-domain tasks<br/>milestones · compositional split"] -->|train + dev| F
+    F["<b>forge-rl</b><br/>validate → audit → run → train<br/>TRL SFT · DPO · GRPO"] -->|held-out eval| AC
+    AC["<b>ai-code-evaluation-benchmarks</b><br/>38 hard single-domain tasks<br/>never trained on"]
+    F -->|audit every task| CS
+    F -->|audit every task| AC
+```
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+#### ⚒️ [forge-rl](https://github.com/mahmedahmed3355/forge-rl)
+Workbench for Harbor / Terminal-Bench tasks: **prove a task can be trusted as a reward**, run any agent in
+a Docker container per episode, train with TRL, report what changed.
+
+- 6 shortcut probes + oracle and no-op checks
+- milestone rewards (`mean` · `gated` · `all`)
+- training variants that start mid-task
+- compositional train/test split checks
+- CI: lint, tests, Docker, training smoke
+
+<img src="https://img.shields.io/github/stars/mahmedahmed3355/forge-rl?style=flat-square&color=00BFFF" alt="stars" /> <img src="https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square" alt="license" />
+
+</td>
+<td width="33%" valign="top">
+
+#### 🧩 [CrossStack-Bench](https://github.com/mahmedahmed3355/CrossStack-Bench)
+Long tasks that cross layers of a system (GPU code, training, backend, caches, deployment). One score per
+milestone, and a test split of **domain combinations never seen together in training**.
+
+- built for RL training, not only eval
+- every task validated + audited in CI
+- canary strings against contamination
+- early: tasks being added
+
+<img src="https://img.shields.io/github/stars/mahmedahmed3355/CrossStack-Bench?style=flat-square&color=00BFFF" alt="stars" /> <img src="https://img.shields.io/badge/status-early-orange?style=flat-square" alt="status" />
+
+</td>
+<td width="33%" valign="top">
+
+#### 🎯 [AI Code Evaluation Benchmarks](https://mahmedahmed3355.github.io/ai-code-evaluation-benchmarks)
+38 hard Terminal-Bench–style tasks: CUDA, distributed training, Kubernetes, backend, data engineering,
+algorithms, Arabic NLP.
+
+- oracle = 1, no-op = 0 on every task
+- **35 / 36 CPU tasks robust** against all shortcut probes ([report](https://github.com/mahmedahmed3355/ai-code-evaluation-benchmarks/blob/main/results/forge-audit.md))
+- held out: never used for training
+
+<img src="https://img.shields.io/github/stars/mahmedahmed3355/ai-code-evaluation-benchmarks?style=flat-square&color=00BFFF" alt="stars" /> <img src="https://img.shields.io/badge/tasks-38-blueviolet?style=flat-square" alt="tasks" />
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🧠 Quote
+### 🏆 Achievements
 
-> “Turning ideas into **AI-driven realities** — one model at a time.” 🚀  
+| | |
+|:---:|:---|
+| 🥇 | **LILTBench Hackathon** (Lilt × AI Collective): authored 3 Arabic evaluation tasks (Easy → Very Hard) for a 92-task multilingual LLM benchmark; one task scored a **perfect 15 / 15**. Team rank #6 of 7. [Leaderboard](https://github.com/lilt/liltbench-tasks-public/blob/main/LEADERBOARD.md) |
+| 🛡️ | **Shortcut audit of a 38-task agent benchmark**: 6 non-solutions run against every CPU task on GitHub Actions; 35 / 36 robust, one partial-credit leak found (14% for an empty `{}`), and one bug found and fixed in the audit tool itself. |
+| 📄 | **3 publications** on Zenodo (computer vision: plant disease classification, cutting-technique assessment, ball tracking). |
+| ✅ | **Micro1 certified**: passed Micro1's AI technical evaluation and joined its vetted talent pool. |
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:ADD8E6&height=100&section=footer"/>
-</div>
+<details>
+<summary><b>📜 Micro1 certificate</b></summary>
+<br />
+<p align="center"><img src="micro1_certificate.png" alt="Micro1 certificate" width="520" /></p>
+</details>
+
+---
+
+### 🧠 What I work with
+
+<table>
+<tr><td><b>RL & post-training</b></td><td>
+<img src="https://img.shields.io/badge/TRL-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/GRPO_·_DPO_·_SFT-555?style=flat-square" />
+<img src="https://img.shields.io/badge/LoRA_·_QLoRA-555?style=flat-square" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+</td></tr>
+<tr><td><b>Agent evaluation</b></td><td>
+<img src="https://img.shields.io/badge/Harbor-0F2027?style=flat-square" />
+<img src="https://img.shields.io/badge/Terminal--Bench-0F2027?style=flat-square&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/Deterministic_verifiers-555?style=flat-square" />
+<img src="https://img.shields.io/badge/Anti--cheat_auditing-555?style=flat-square" />
+</td></tr>
+<tr><td><b>Serving & GPU</b></td><td>
+<img src="https://img.shields.io/badge/vLLM-FF9D00?style=flat-square" />
+<img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" />
+<img src="https://img.shields.io/badge/DDP_·_FSDP-555?style=flat-square" />
+<img src="https://img.shields.io/badge/Triton_Inference-76B900?style=flat-square&logo=nvidia&logoColor=white" />
+</td></tr>
+<tr><td><b>Infrastructure</b></td><td>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
+</td></tr>
+<tr><td><b>Applied ML</b></td><td>
+<img src="https://img.shields.io/badge/RAG_·_Agents-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/Detection_·_Segmentation_·_OCR-555?style=flat-square" />
+</td></tr>
+</table>
+
+---
+
+### 📄 Publications
+
+| Title | Link |
+|:---|:---:|
+| Paddy Leaf Disease Classification using Enhanced CoAtNet + MobileNetV2 | [Zenodo](https://zenodo.org/doi/10.5281/zenodo.17068685) |
+| AI-Powered Assessment of Vegetable Cutting Techniques | [DOI](https://doi.org/10.5281/zenodo.17566233) |
+| YOLO + Kalman Filter for Tennis Ball Tracking | [DOI](https://doi.org/10.5281/zenodo.17142022) |
+
+---
+
+<details>
+<summary><b>🗂️ More projects (LLM apps, computer vision, competitions)</b></summary>
+<br />
+
+| Project | What it is | Link |
+|:---|:---|:---:|
+| AgentForge-Bench | Agent tasks wrapped for Gymnasium & OpenEnv | [GitHub](https://github.com/mahmedahmed3355/AgentForge-Bench) |
+| RLHF Notebooks | RLHF implementation notebooks | [GitHub](https://github.com/mahmedahmed3355/RLHF_notebooks) |
+| Recommendation System | LLM + RAG + CV pipeline | [GitHub](https://github.com/mahmedahmed3355/AI_Recommandiation_System) |
+| Medical Imaging Diagnosis Agent | Streamlit + LLM + CV | [GitHub](https://github.com/mohamed12ahmed/medical_imaging_agent) |
+| Medical Image Chatbot | RAG + ChromaDB | [GitHub](https://github.com/mahmedahmed3355/Medical_chatbot_RAG) |
+| AI News Agent Team | Multi-agent educational content generator | [GitHub](https://github.com/mahmedahmed3355/News_Research-AI) |
+| Text-to-MySQL | English / Arabic text to executable MySQL | [GitHub](https://github.com/mahmedahmed3355/Text-to-MySQL-Queries) |
+| Multimodal Remote Sensing | GeoCLIP & Flamingo on satellite imagery | [GitHub](https://github.com/mahmedahmed3355/Multimodal-RemoteSensing-Understanding) |
+| Attention in CV | Attention techniques for computer vision | [GitHub](https://github.com/mahmedahmed3355/attention-in-cv) |
+| AI Image Restoration | Denoising & super-resolution | [Hugging Face](https://huggingface.co/spaces/mohamed12ahmed/Restormer_Santi) |
+| OCR Scanner | Multi-page scan to PDF with Tesseract | [Hugging Face](https://huggingface.co/spaces/mohamed12ahmed/OCRscanFix) |
+| CAMELYON17 | Breast cancer detection with deep learning | [GitHub](https://github.com/mahmedahmed3355/CAMELYON17-Breast-Cancer-Detection) |
+| CGIAR Root Volume | Root volume from plant images, multi-modal | [GitHub](https://github.com/mahmedahmed3355/CGIAR-Root-Volume-Estimation-Challenge) |
+| Zindi Flood Mapping | Flood-affected areas in South Africa | [GitHub](https://github.com/mahmedahmed3355/ZINDI--Mapping-Floods-in-South-Africa) |
+| Smart Hotel Reservation | LightGBM + OCR agent | [GitHub](https://github.com/mahmedahmed3355/Smart-Hotel-Reservation-System-AI-Powered) |
+| AI Bubble Sheet | OpenCV + LSD edge detection + Flutter | [GitHub](https://github.com/mahmedahmed3355/Bubble-Sheet-with-Flutter) |
+| AI Music Composer | End-to-end on K8s, Jenkins, GCP | [GitHub](https://github.com/mahmedahmed3355/-AI-Music-Composer-) |
+
+</details>
+
+---
+
+### 📈 Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahmedahmed3355&bg_color=0D1117&color=00BFFF&line=00BFFF&point=FFFFFF&area=true&area_color=00BFFF&hide_border=true" width="100%" alt="Contribution graph" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mahmedahmed3355&theme=tokyonight&hide_border=true&background=0D1117&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmedahmed3355/mahmedahmed3355/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/mahmedahmed3355/mahmedahmed3355/output/snake.svg" alt="Contribution snake" />
+  </picture>
+</p>
+
+---
+
+### 📬 Contact
+
+📧 [ML_mohamed_ahmed_87@outlook.com](mailto:ML_mohamed_ahmed_87@outlook.com) ·
+💼 [LinkedIn](https://www.linkedin.com/in/mohamed-ahmed-687209383/) ·
+🧾 [ORCID](https://orcid.org/0009-0001-3342-7233) ·
+🧠 [Blog](https://deeplearning4computervision.blogspot.com/) ·
+🌐 [Turing profile](https://matching.turing.com/developer-resume-preview/5a6633e073a587a1308830e22e25c3476db9225542b473) ·
+🧮 [LeetCode](https://leetcode.com/u/mohamed2236945/)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:203A43,100:0F2027&height=110&section=footer" width="100%" alt="" />
+</p>
